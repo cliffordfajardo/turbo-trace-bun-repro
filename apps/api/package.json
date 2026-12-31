@@ -1,0 +1,7 @@
+{
+  "name": "@demo/api",
+  "private": true,
+  "exports": { "./race": "./race.ts" },
+  "dependencies": { "@demo/domain": "workspace:*" },
+  "scripts": { "test": "bun test --isolate" }
+}

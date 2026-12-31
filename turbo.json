@@ -1,1 +1,8 @@
-{"tasks":{"test":{}}}
+{
+  "futureFlags": { "affectedUsingTaskInputs": true },
+  "remoteCache": { "enabled": false },
+  "tasks": {
+    "transit": { "dependsOn": ["^transit"] },
+    "test": { "dependsOn": ["transit"] }
+  }
+}

@@ -1,12 +1,11 @@
 {
-  "name": "turbo-trace-bun-repro",
+  "name": "turbo-trace-mixed-runners",
   "private": true,
   "packageManager": "bun@1.5.0",
+  "workspaces": ["apps/*", "packages/*"],
   "scripts": {
-    "test": "bun test",
-    "repro": "bun test && export TURBO_EXPERIMENTAL_TRACE=1 && turbo trace affected --changed README.md --json && turbo trace affected --changed sum.ts --json"
+    "test": "turbo run test",
+    "repro": "bun repro.ts"
   },
-  "devDependencies": {
-    "turbo": "2.11.18"
-  }
+  "devDependencies": { "turbo": "2.11.18" }
 }

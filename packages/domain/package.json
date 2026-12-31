@@ -1,0 +1,6 @@
+{
+  "name": "@demo/domain",
+  "private": true,
+  "exports": { "./distance": "./distance.ts" },
+  "scripts": { "test": "bun test" }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "@demo/mobile",
+  "private": true,
+  "dependencies": { "@demo/domain": "workspace:*" },
+  "scripts": { "test": "bun test --isolate" }
+}

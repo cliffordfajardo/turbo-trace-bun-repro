@@ -1,0 +1,8 @@
+{
+  "name": "@demo/web",
+  "private": true,
+  "type": "module",
+  "dependencies": { "@demo/api": "workspace:*" },
+  "devDependencies": { "vitest": "5.1.2" },
+  "scripts": { "test": "bun test --isolate server && vitest run" }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "turbo-trace-bun-repro",
+  "private": true,
+  "packageManager": "bun@1.5.0",
+  "scripts": {
+    "test": "bun test",
+    "repro": "bun test && export TURBO_EXPERIMENTAL_TRACE=1 && turbo trace affected --changed README.md --json && turbo trace affected --changed sum.ts --json"
+  },
+  "devDependencies": {
+    "turbo": "2.11.18"
+  }
+}
